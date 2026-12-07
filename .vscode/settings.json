@@ -1,0 +1,22 @@
+{
+	"nuxt.isNuxtApp": false,
+	"js/ts.experimental.useTsgo": true,
+	"vize.enable": true,
+	"vize.editor.enable": true,
+	"vize.lint.enable": false,
+	"vize.typecheck.enable": true,
+	"vize.typecheck.timeoutMs": 150000,
+	"vize.autoInsert.enable": true,
+	"vize.codeActions.enable": true,
+	"vize.completion.enable": true,
+	"vize.formatting.enable": true,
+	"vize.autoInsert.autoClosingTags": true,
+	"js/ts.contentMappers.enabled": true,
+	"vize.definition.enable": true,
+	"vize.trace.server": "verbose",
+	"vize.ecosystem.enable": false,
+	"js/ts.preferences.includePackageJsonAutoImports": "on",
+	"vize.server.preferWorkspace": true,
+	"vize.serverPath": "./node_modules/.bin/vize.exe",
+	"js/ts.tsdk.path": "node_modules\\typescript"
+}

@@ -1,0 +1,22 @@
+{
+  "name": "vize-repro-1",
+  "scripts": {
+    "dev": "vike dev",
+    "build": "vike build",
+    "preview": "vike build && vike preview"
+  },
+  "dependencies": {
+    "vike": "^0.4.270",
+    "vike-vue": "^0.9.16",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "tsrs": "^7.1.0-rc.1",
+    "typescript": "^7.1.1-rc",
+    "vite": "^8.4.0",
+    "vize": "0.857.0"
+  },
+  "type": "module"
+}
